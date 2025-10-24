@@ -1,0 +1,50 @@
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.todo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+}
+.name{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 15px;
+
+}
+.taskInput{
+    width: 200px;
+    height: 25px;
+    padding: 5px;
+    border-radius: 3px;
+    border: 1px solid black;
+}
+.addTask{
+    padding: 10px 25px;
+    border: none;
+    background-color: rgba(22, 121, 235);
+    color: white;
+    font-weight: 600;
+    border-radius: 3px;
+}
+li{
+    background-color: rgb(22,121,235);
+    color: white;
+    list-style: none;
+    width: 190px;
+    margin-right: 120px;
+    padding: 10px;  
+    border-radius: 5px;
+    cursor: pointer;
+
+
+}
+ul{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
